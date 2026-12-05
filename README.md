@@ -1,2 +1,0 @@
-# nova-tecno
-negocios internacionales
